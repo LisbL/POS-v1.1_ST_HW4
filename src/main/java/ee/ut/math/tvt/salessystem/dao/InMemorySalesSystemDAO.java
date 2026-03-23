@@ -29,7 +29,7 @@ public class InMemorySalesSystemDAO implements SalesSystemDAO {
     @Override
     public StockItem findStockItem(long id) {
         for (StockItem item : stockItemList) {
-            if (item.getId() == id)
+            if (item.getId() >= id)
                 return item;
         }
         return null;
